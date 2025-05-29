@@ -1,0 +1,459 @@
+/* Global Styles */
+:root {
+    --primary-color: #27ae60;
+    --secondary-color: #2ecc71;
+    --dark-color: #2c3e50;
+    --light-color: #ecf0f1;
+    --danger-color: #e74c3c;
+    --success-color: #2ecc71;
+    --warning-color: #f39c12;
+    --white: #fff;
+    --black: #333;
+    --gray: #95a5a6;
+    --max-width: 1200px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+
+body {
+    background: var(--white);
+    color: var(--black);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: var(--black);
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.6rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: capitalize;
+}
+
+.btn:hover {
+    background: var(--secondary-color);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.heading h2 {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--dark-color);
+    text-transform: capitalize;
+}
+
+.heading p {
+    font-size: 1.6rem;
+    color: var(--gray);
+    max-width: 70%;
+    margin: 0 auto;
+}
+
+/* Header Styles */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: var(--white);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--dark-color);
+}
+
+header .logo img {
+    width: 4rem;
+    margin-right: 1rem;
+}
+
+header .navbar ul {
+    display: flex;
+}
+
+header .navbar ul li {
+    margin-left: 3rem;
+}
+
+header .navbar ul li a {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--dark-color);
+    transition: color 0.3s ease;
+    text-transform: capitalize;
+}
+
+header .navbar ul li a:hover {
+    color: var(--primary-color);
+}
+
+#menu-icon {
+    font-size: 3rem;
+    color: var(--dark-color);
+    cursor: pointer;
+    display: none;
+}
+
+/* Home Section */
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15rem 5% 5rem;
+}
+
+.home .home-text {
+    flex: 1;
+    padding-right: 3rem;
+}
+
+.home .home-text span {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.home .home-text h1 {
+    font-size: 5rem;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+    color: var(--dark-color);
+}
+
+.home .home-text p {
+    font-size: 1.6rem;
+    color: var(--gray);
+    margin-bottom: 3rem;
+    max-width: 90%;
+}
+
+.home .home-img {
+    flex: 1;
+    animation: bounce 3s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* Deals Section */
+.deals {
+    padding: 8rem 5%;
+    background: #f9f9f9;
+}
+
+.deals h2 {
+    text-align: center;
+    font-size: 3.5rem;
+    margin-bottom: 5rem;
+    color: var(--dark-color);
+}
+
+.deals-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 3rem;
+}
+
+.deal-item {
+    background: var(--white);
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.deal-item:hover {
+    transform: translateY(-10px);
+}
+
+.deal-item .box-img {
+    height: 25rem;
+    overflow: hidden;
+}
+
+.deal-item .box-img img {
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.deal-item:hover .box-img img {
+    transform: scale(1.1);
+}
+
+.deal-item h3 {
+    font-size: 1.8rem;
+    padding: 1.5rem;
+    color: var(--dark-color);
+}
+
+.deal-item .price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    padding: 0 1.5rem 1.5rem;
+}
+
+.deal-item .price .original-price {
+    font-size: 1.6rem;
+    color: var(--gray);
+    text-decoration: line-through;
+    margin-left: 1rem;
+}
+
+/* Shop Section */
+.shop {
+    padding: 8rem 5%;
+}
+
+.shop-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 3rem;
+}
+
+.shop-box {
+    background: var(--white);
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.shop-box:hover {
+    transform: translateY(-10px);
+}
+
+.shop-box .shop-img {
+    height: 25rem;
+    overflow: hidden;
+}
+
+.shop-box .shop-img img {
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.shop-box:hover .shop-img img {
+    transform: scale(1.1);
+}
+
+.shop-box h3 {
+    font-size: 1.8rem;
+    padding: 1.5rem;
+    color: var(--dark-color);
+}
+
+.shop-box .price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    padding: 0 1.5rem;
+}
+
+.shop-box .add-to-cart {
+    width: 100%;
+    padding: 1.5rem;
+    background: var(--primary-color);
+    color: var(--white);
+    border: none;
+    font-size: 1.6rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.shop-box .add-to-cart:hover {
+    background: var(--secondary-color);
+}
+
+/* Testimonials Section */
+.testimonials {
+    padding: 8rem 5%;
+    background: #f9f9f9;
+}
+
+.testimonial-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 3rem;
+}
+
+.testimonial-box {
+    background: var(--white);
+    padding: 3rem;
+    border-radius: 1rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-box .customer-img {
+    width: 8rem;
+    height: 8rem;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 2rem;
+}
+
+.testimonial-box .customer-img img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.testimonial-box .customer-review {
+    text-align: center;
+}
+
+.testimonial-box .customer-review h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: var(--dark-color);
+}
+
+.testimonial-box .customer-review .stars {
+    color: var(--warning-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.6rem;
+}
+
+.testimonial-box .customer-review p {
+    font-size: 1.6rem;
+    color: var(--gray);
+    font-style: italic;
+}
+
+/* Contact Section */
+.contact {
+    padding: 8rem 5%;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 5rem;
+}
+
+.contact-info {
+    padding: 3rem;
+}
+
+.contact-info h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--dark-color);
+}
+
+.contact-info p {
+    font-size: 1.6rem;
+    color: var(--gray);
+    margin-bottom: 3rem;
+}
+
+.contact-info .address-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.contact-info .address-item i {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-right: 1.5rem;
+    width: 3rem;
+}
+
+.contact-info .address-item span {
+    font-size: 1.6rem;
+    color: var(--dark-color);
+}
+
+.contact-info .social {
+    margin-top: 3rem;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.contact-info .social a {
+    width: 4rem;
+    height: 4rem;
+    background: var(--light-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: var(--dark-color);
+    transition: all 0.3s ease;
+}
+
+.contact-info .social a:hover {
+    background: var(--primary-color);
+    color: var(--white);
+}
+
+.contact-form {
+    padding: 3rem;
+    background: #f9f9f9;
+    border-radius: 1rem;
+}
+
+.contact-form .form
