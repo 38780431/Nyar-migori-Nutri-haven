@@ -6,16 +6,27 @@
     <title>NutriHaven - Healthy Restaurant</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
     <meta name="description" content="NutriHaven offers healthy, nutritious meals made with fresh ingredients for a balanced lifestyle">
 </head>
 <body>
+    <div class="topbar">
+        <div class="topbar-contact">
+            <a href="tel:+254758946742"><i class="bx bxs-phone" aria-hidden="true"></i> +254 75 894 6742</a>
+            <a href="mailto:jnyadwera@yahoo.com"><i class="bx bxs-envelope" aria-hidden="true"></i> jnyadwera@yahoo.com</a>
+            <span><i class="bx bxs-map" aria-hidden="true"></i> Oyugis, Kenya</span>
+        </div>
+        <a class="topbar-order" href="https://wa.me/254758946742" target="_blank" rel="noopener noreferrer">Order on WhatsApp <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+    </div>
     <header>
         <a href="#" class="logo" aria-label="NutriHaven Home">
             <img src="https://i.postimg.cc/s2Ywg6YR/logo.png" alt="NutriHaven Logo">
-            NYAR MIGORI NUTRI-HAVEN
+            <span>NYAR MIGORI<small>NUTRI-HAVEN</small></span>
         </a>
-        <button class="bx bx-menu" id="menu-icon" aria-label="Toggle navigation menu"></button>
-        <nav class="navbar">
+        <button class="bx bx-menu" id="menu-icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-navigation"></button>
+        <nav class="navbar" id="site-navigation">
             <ul>
                 <li><a href="#home">HOME</a></li>
                 <li><a href="#about">ABOUT</a></li>
@@ -29,43 +40,66 @@
     <main>
         <section class="home" id="home">
             <div class="home-text">
-                <span>Welcome to our</span>
-                <h1>Healthy Food <br>Collection</h1>
+                <span class="hero-kicker"><i class="bx bxs-leaf" aria-hidden="true"></i> Fresh choices, feel-good meals</span>
+                <h1>Fresh flavours <span>for every day.</span></h1>
                 <p>Discover our carefully curated selection of nutritious and delicious meals, made with fresh ingredients to nourish your body and soul.</p>
-                <a href="#shop" class="btn">Our Menu</a>
+                <div class="hero-actions">
+                    <a href="#shop" class="btn">Explore the menu <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+                    <a href="https://wa.me/254758946742" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Order on WhatsApp</a>
+                </div>
+                <p class="hero-note"><i class="bx bxs-check-circle" aria-hidden="true"></i> Browse the menu, then send your order directly to us.</p>
             </div>
             <div class="home-img bounce">
-                <img src="image/healthy food collection.jpg" alt="Fresh healthy salad" loading="lazy">
+                <img src="healthy food collection.jpg" alt="Fresh healthy salad" fetchpriority="high">
+                <div class="hero-image-note"><i class="bx bxs-star" aria-hidden="true"></i><span>Fresh, colourful &amp; satisfying</span></div>
             </div>
         </section>
 
-        <section class="deals" id="about">
-            <h2>Today's Special Deals</h2>
+        <section class="story" id="about">
+            <div class="story-image">
+                <img src="rainbow.jpg" alt="Colourful salad made with fresh vegetables" loading="lazy">
+                <div class="story-image-label"><i class="bx bxs-leaf" aria-hidden="true"></i> A brighter way to eat</div>
+            </div>
+            <div class="story-copy">
+                <span class="eyebrow">A LITTLE ABOUT US</span>
+                <h2>Good food should feel <span>good, too.</span></h2>
+                <p>At Nyar Migori Nutri-Haven, we bring together colourful ingredients and satisfying flavours in a menu made for everyday enjoyment.</p>
+                <p>Explore today's offers, find a favourite, and send your order through WhatsApp.</p>
+                <a class="text-link" href="#shop">Find your next favourite <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+            </div>
+        </section>
+
+        <section class="deals" id="deals">
+            <div class="section-heading">
+                <span class="eyebrow">GOOD THINGS, ON OFFER</span>
+                <h2>Today's special deals</h2>
+                <p>Take a look at the current offers from our menu.</p>
+            </div>
             <div class="deals-container">
                 <div class="deal-item">
                     <div class="box-img">
-                        <img src="image/OIP (1).jpg" alt="Chicken and eggs salad with extra portion" loading="lazy">
+                        <img src="OIP (1).jpg" alt="Chicken and eggs salad with extra portion" loading="lazy">
                     </div>
                     <h3>Chicken and Eggs Salad (Extra Portion)</h3>
                     <div class="price">Ksh. 1,899 <span class="original-price">Ksh. 2,499</span></div>
                 </div>
                 <div class="deal-item">
                     <div class="box-img">
-                        <img src="image/OIP (2).jpg" alt="Chicken and eggs salad" loading="lazy">
+                        <img src="OIP (2).jpg" alt="Chicken and eggs salad" loading="lazy">
                     </div>
                     <h3>Chicken and Eggs Salad</h3>
                     <div class="price">Ksh. 1,299 <span class="original-price">Ksh. 1,599</span></div>
                 </div>
                 <div class="deal-item">
                     <div class="box-img">
-                        <img src="image/greeen salad.jpg" alt="Green salad with cheese" loading="lazy">
+                        <img src="greeen salad.jpg" alt="Green salad with cheese" loading="lazy">
                     </div>
                     <h3>Green Salad with Cheese</h3>
                     <div class="price">Ksh. 899 <span class="original-price">ksh. 1,099</span></div>
                 </div>
                 <div class="deal-item">
                     <div class="box-img">
-                        <img src="image/OIP.jpg" alt="Mixed colorful salad" loading="lazy">
+                        <img src="OIP.jpg" alt="Mixed colorful salad" loading="lazy">
                     </div>
                     <h3>Mixed Colorful Salad</h3>
                     <div class="price">Ksh. 1,399 <span class="original-price">Ksh. 1,699</span></div>
@@ -75,72 +109,83 @@
 
         <section class="shop" id="shop">
             <div class="heading">
-                <h2>Our Food Shop</h2>
-                <p>Explore our wide selection of fresh, healthy meals prepared daily by our expert chefs using premium ingredients</p>
+                <span class="eyebrow">MADE FOR YOUR CRAVINGS</span>
+                <h2>Explore the menu</h2>
+                <p>Browse the selection, add your favourites to the cart, and send your order via WhatsApp.</p>
             </div>
             <div class="shop-container">
                 <div class="shop-box">
                     <div class="shop-img">
-                        <img src="image/download.jpg" alt="White sauce salad with lentils" loading="lazy">
+                        <img src="download.jpg" alt="White sauce salad with lentils" loading="lazy">
                     </div>
                     <h3>White Sauce Salad with Lentils</h3>
                     <div class="price">Ksh. 1,899</div>
-                    <button class="add-to-cart" aria-label="Add to cart">
+                    <button class="add-to-cart" type="button" aria-label="Add White Sauce Salad with Lentils to cart">
                         <i class="bx bxs-cart-add"></i> Add to Cart
                     </button>
                 </div>
                 <div class="shop-box">
                     <div class="shop-img">
-                        <img src="image/beetroot.jpg" alt="Green sauce salad with beetroot" loading="lazy">
+                        <img src="beetroot.jpg" alt="Green sauce salad with beetroot" loading="lazy">
                     </div>
                     <h3>Green Sauce Salad with Beetroot</h3>
                     <div class="price">Ksh. 1,599</div>
-                    <button class="add-to-cart" aria-label="Add to cart">
+                    <button class="add-to-cart" type="button" aria-label="Add Green Sauce Salad with Beetroot to cart">
                         <i class="bx bxs-cart-add"></i> Add to Cart
                     </button>
                 </div>
                 <div class="shop-box">
                     <div class="shop-img">
-                        <img src="image/rainbow.jpg" alt="Rainbow salad" loading="lazy">
+                        <img src="rainbow.jpg" alt="Rainbow salad" loading="lazy">
                     </div>
                     <h3>Rainbow Salad</h3>
                     <div class="price">Ksh. 1,499</div>
-                    <button class="add-to-cart" aria-label="Add to cart">
+                    <button class="add-to-cart" type="button" aria-label="Add Rainbow Salad to cart">
                         <i class="bx bxs-cart-add"></i> Add to Cart
                     </button>
                 </div>
                 <div class="shop-box">
                     <div class="shop-img">
-                        <img src="image/OIP (2).jpg" alt="Green salad with lentils" loading="lazy">
+                        <img src="OIP (2).jpg" alt="Green salad with lentils" loading="lazy">
                     </div>
                     <h3>Green Salad with Lentils</h3>
                     <div class="price">Ksh. 1,999</div>
-                    <button class="add-to-cart" aria-label="Add to cart">
+                    <button class="add-to-cart" type="button" aria-label="Add Green Salad with Lentils to cart">
                         <i class="bx bxs-cart-add"></i> Add to Cart
                     </button>
                 </div>
                 <div class="shop-box">
                     <div class="shop-img">
-                        <img src="image/healthy food collection.jpg" alt="Salad with mushroom and seeds" loading="lazy">
+                        <img src="healthy food collection.jpg" alt="Salad with mushroom and seeds" loading="lazy">
                     </div>
                     <h3>Salad with Mushroom and Seeds</h3>
                     <div class="price">Ksh. 1,199</div>
-                    <button class="add-to-cart" aria-label="Add to cart">
+                    <button class="add-to-cart" type="button" aria-label="Add Salad with Mushroom and Seeds to cart">
                         <i class="bx bxs-cart-add"></i> Add to Cart
                     </button>
+                </div>
+            </div>
+            <div class="cart-summary" id="cart-summary" hidden>
+                <h3>Your cart (<span id="cart-count">0</span>)</h3>
+                <ul id="cart-items" aria-live="polite"></ul>
+                <p class="cart-total">Total: <strong id="cart-total">Ksh. 0</strong></p>
+                <div class="cart-actions">
+                    <button class="btn" id="order-via-whatsapp" type="button" disabled>Order via WhatsApp</button>
+                    <button class="cart-clear" id="clear-cart" type="button">Clear cart</button>
                 </div>
             </div>
         </section>
 
         <section class="testimonials" id="testimonials">
             <div class="heading">
-                <h2>Customer Testimonials</h2>
+                <span class="eyebrow">KIND WORDS</span>
+                <h2>Our customers' feedback</h2>
                 <p>Read what our customers say about their experiences with our healthy food collection. We value your feedback!</p>
             </div>
             <div class="testimonial-container">
                 <div class="testimonial-box">
                     <div class="customer-img">
-                        <img src="image/IMG_20250221_112355_HDR~2.jpg" alt="Customer JAPHETH RALPH NYADWERA" loading="lazy">
+                        <img src="IMG_20250221_112355_HDR~2.jpg" alt="Customer Japheth Ralph Nyadwera" loading="lazy">
                     </div>
                     <div class="customer-review">
                         <h3>JAPHETH RALPH NYADWERA</h3>
@@ -156,7 +201,7 @@
                 </div>
                 <div class="testimonial-box">
                     <div class="customer-img">
-                        <img src="image/Screenshot_20250526-160951~2.png"AKOTH BERYL ASIN" loading="lazy">
+                        <img src="Screenshot_20250526-160951~2.png" alt="Customer Akoth Beryl Asin" loading="lazy">
                     </div>
                     <div class="customer-review">
                         <h3>AKOTH BERYL ASIN</h3>
@@ -172,7 +217,7 @@
                 </div>
                 <div class="testimonial-box">
                     <div class="customer-img">
-                        <img src="image/IMG-20250228-WA0055~2.jpg" alt="Customer Helina Mensah" loading="lazy">
+                        <img src="IMG-20250228-WA0055~2.jpg" alt="Customer Euphemia Atieno" loading="lazy">
                     </div>
                     <div class="customer-review">
                         <h3>EUPHEMIA ATIENO</h3>
@@ -191,6 +236,7 @@
 
         <section class="contact" id="contact">
             <div class="heading">
+                <span class="eyebrow">WE'RE HERE TO HELP</span>
                 <h2>Contact Us</h2>
                 <p>We'd love to hear from you</p>
             </div>
@@ -205,11 +251,11 @@
                         </div>
                         <div class="address-item">
                             <i class="bx bxs-phone"></i>
-                            <span>+254 75 894 6742</span>
+                            <a href="tel:+254758946742">+254 75 894 6742</a>
                         </div>
                         <div class="address-item">
                             <i class="bx bxs-envelope"></i>
-                            <span>jnyadwera@yahoo.com</span>
+                            <a href="mailto:jnyadwera@yahoo.com">jnyadwera@yahoo.com</a>
                         </div>
                     </div>
                     <div class="social">
@@ -219,7 +265,7 @@
                     </div>
                 </div>
                 <div class="contact-form">
-                    <form action="#" method="POST">
+                    <form id="contact-form">
                         <div class="form-group">
                             <label for="name">Name</label>
                             <input type="text" id="name" name="name" placeholder="Your name" required>
@@ -232,7 +278,7 @@
                             <label for="message">Message</label>
                             <textarea id="message" name="message" cols="30" rows="6" placeholder="Your message" required></textarea>
                         </div>
-                        <button type="submit" class="btn">Send Message</button>
+                        <button type="submit" class="btn">Send Message via WhatsApp</button>
                     </form>
                 </div>
             </div>
@@ -240,7 +286,8 @@
     </main>
 
     <footer class="copyright">
-        <p>&copy; 2025 <span>Nyar Migori Nutri-Haven</span>. All rights reserved.</p>
+        <p>&copy; 2026 <span>Nyar Migori Nutri-Haven</span>. All rights reserved.</p>
+        <p class="theme-credit">Website design based on <a href="https://themewagon.com/themes/sarab/" target="_blank" rel="noopener noreferrer">Sarab by ThemeWagon</a> and <a href="https://bestwpware.com/" target="_blank" rel="noopener noreferrer">BestWPWare</a>.</p>
     </footer>
 
     <script src="script.js"></script>
