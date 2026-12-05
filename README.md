@@ -1,7 +1,5 @@
 # Nyar-Migori Nutri-Haven
 
-[![Deploy static site to GitHub Pages](https://github.com/38780431/Nyar-migori-Nutri-haven/actions/workflows/pages.yml/badge.svg)](https://github.com/38780431/Nyar-migori-Nutri-haven/actions/workflows/pages.yml)
-
 A responsive static website for browsing the Nutri-Haven menu and contacting the business.
 
 ## Features
@@ -27,7 +25,7 @@ Then visit `http://localhost:8000`.
 
 ## Deploy on GitHub Pages
 
-The included GitHub Actions workflow deploys the site whenever changes are pushed to `main`. For the first deployment, open **Settings > Pages**, set **Build and deployment > Source** to **GitHub Actions**, and save. You can then push to `main` or run the workflow manually from the **Actions** tab. The published site URL is:
+The site files are in the repository root. In **Settings > Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, then save. GitHub Pages will publish the site from that branch and update it whenever changes are pushed to `main`. The site URL is:
 
 https://38780431.github.io/Nyar-migori-Nutri-haven/
 
