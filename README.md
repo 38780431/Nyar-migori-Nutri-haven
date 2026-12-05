@@ -27,7 +27,7 @@ Then visit `http://localhost:8000`.
 
 ## Deploy on GitHub Pages
 
-The included GitHub Actions workflow deploys the site whenever changes are pushed to `main`. In the repository, open **Settings > Pages** and set **Build and deployment > Source** to **GitHub Actions**. The published site URL is:
+The included GitHub Actions workflow deploys the site whenever changes are pushed to `main`. For the first deployment, open **Settings > Pages**, set **Build and deployment > Source** to **GitHub Actions**, and save. You can then push to `main` or run the workflow manually from the **Actions** tab. The published site URL is:
 
 https://38780431.github.io/Nyar-migori-Nutri-haven/
 
