@@ -1,5 +1,7 @@
 # Nyar-Migori Nutri-Haven
 
+[![Deploy static site to GitHub Pages](https://github.com/38780431/Nyar-migori-Nutri-haven/actions/workflows/pages.yml/badge.svg)](https://github.com/38780431/Nyar-migori-Nutri-haven/actions/workflows/pages.yml)
+
 A responsive static website for browsing the Nutri-Haven menu and contacting the business.
 
 ## Features
