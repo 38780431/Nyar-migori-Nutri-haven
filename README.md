@@ -29,6 +29,8 @@ The site files are in the repository root. In **Settings > Pages**, choose **Dep
 
 https://38780431.github.io/Nyar-migori-Nutri-haven/
 
+After saving the publishing source, push a commit to `main` to start the first build. Check the repository's **Actions** tab for the Pages build and deployment status.
+
 Keep `index.html`, `style.css`, `script.js`, and the image files at the same directory level so their relative paths resolve.
 
 The site can also be deployed to Vercel or another static host.
